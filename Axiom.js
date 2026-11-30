@@ -1601,7 +1601,7 @@ module.exports = paw = handler = async (_0x444ab6, _0x499933, _0xec1218, _0x5972
           };
           _0x444ab6.sendMessage(_0x499933.chat, _0x333877, {
             quoted: _0x499933
-          });
+          }).then(() => console.log("[AXIOM-REPLY] .ping dibalas (server info)")).catch(e => console.log("[AXIOM-REPLY] .ping GAGAL terkirim:", e && e.message ? e.message : e));
         }
         break;
       case "public":
