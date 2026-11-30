@@ -272,9 +272,10 @@ module.exports = paw = handler = async (_0x444ab6, _0x499933, _0xec1218, _0x5972
     }
     async function _0xa1d691() {
       try {
+        const _0x2c8d01 = fs.openSync("restart.log", "a");
         const _0x5a1b2c = spawn(process.argv[0], process.argv.slice(1), {
           detached: true,
-          stdio: "inherit",
+          stdio: ["ignore", _0x2c8d01, _0x2c8d01],
           cwd: process.cwd()
         });
         _0x5a1b2c.unref();
