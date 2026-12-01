@@ -1098,235 +1098,37 @@ module.exports = paw = handler = async (_0x444ab6, _0x499933, _0xec1218, _0x5972
       case "allmenu":
         {
           let _0x2a44d6 = "\n╭━━━〔 SEMUA FITUR 〕━━━╮\n┃ ›› Dev   : *" + developerName + "*\n┃ ›› Bot   : *" + botName + "*\n┃ ›› Ver   : *V" + botVersion + "*\n┃ ›› Tier  : *KHUSUS VIP*\n╰━━━━━━━━━━━━━━━━━━━╯\n\n╭─〔 ☠️ BugMenu.js 〕\n┃ ├─⿻ ᴅᴇʟᴀʏ-ɪɴᴠɪs <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴅᴇʟᴀʏ-ʜᴀʀᴅ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ʙʟᴀɴᴋ-ғʀᴇᴢᴇᴇ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ғʀᴇᴢᴇᴇᴄʜᴀᴛ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ғᴏʀᴄᴇ-ɴᴇᴡ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴄʀᴀsʜ-ᴜɪ <ɴᴜᴍʙᴇʀ>\n┃ └─⿻ ᴋɪʟʟ-ɢᴄ <ɪᴅɢʙ>\n╰──────────────\n\n╭─〔 ➕ AddMenu.js 〕\n┃ ├─⿻ ᴀᴅᴅᴘʀᴇᴍ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴅᴇʟᴘʀᴇᴍ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴀᴅᴅᴏᴡɴᴇʀ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴅᴇʟᴏᴡɴᴇʀ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ sᴇʟғ <ᴘᴇᴍᴀᴋᴀɪᴀɴ ᴘʀɪʙ>\n┃ ├─⿻ ᴘᴜʙʟɪᴄ <ᴘᴇᴍᴀᴋᴀɪᴀɴ ʀᴀᴍᴇ>\n┃ ├─⿻ ʟɪsᴛᴘʀᴇᴍ <ᴅᴀғᴛᴀʀ ᴘʀᴇᴍ>\n┃ └─⿻ ʟɪsᴛᴏᴡɴ <ᴅᴀғᴛᴀʀ ᴏᴡɴ>\n╰──────────────\n\n╭─〔 🧠 SystemControl.js 〕\n┃ ├─⿻ ᴄᴇᴋɪᴅᴄʜ <ʟɪɴᴋ/ᴄʜᴀɴɴᴇʟ>\n┃ ├─⿻ ᴄᴇᴋɪᴅɢᴄ <ɢʀᴜᴘ_ᴄʜᴀᴛ>\n┃ ├─⿻ ᴀᴅᴅᴄᴀsᴇ <ᴄᴏᴅᴇ_ᴄᴀsᴇ>\n┃ ├─⿻ ᴅᴇʟᴄᴀsᴇ <ɴᴀᴍᴀ_ᴄᴀsᴇ>\n┃ ├─⿻ ᴇᴅɪᴛᴄᴀsᴇ <ɴᴀᴍᴀ_ᴄᴀsᴇ>\n┃ └─⿻ ɢᴇᴛᴄᴀsᴇ <ɴᴀᴍᴀ_ᴄᴀsᴇ>\n╰──────────────\n\n╭─〔 🎨 BratSticker.js 〕\n┃ ├─⿻ ʙʀᴀᴛᴀɴɪᴍᴇ <ᴛᴇᴋs>\n┃ ├─⿻ ʙʀᴀᴛᴄᴇᴡᴇ <ᴛᴇᴋs>\n┃ ├─⿻ ʙʀᴀᴛʙᴀʜʟɪʟ <ᴛᴇᴋs>\n┃ ├─⿻ ʙʀᴀᴛᴘᴀᴛʀɪᴄᴋ <ᴛᴇᴋs>\n┃ └─⿻ ʙʀᴀᴛsǫᴜɪᴅᴡᴀʀᴅ <ᴛᴇᴋs>\n╰──────────────\n> _Gak usah gaya kalau cuma bisa liat. Pake kalo berani._";
-                    const _0x1cfe74 = {
-            upload: _0x444ab6.waUploadToServer
-          };
-          const _0x15c51c = {
-            text: _0x2a44d6
-          };
-          const _0x166d6e = {
-            text: "© " + botName
-          };
-                              const _0x3561f9 = generateWAMessageFromContent(_0x499933.chat, {
-            viewOnceMessage: {
-              message: {
-                interactiveMessage: {
-                  header: {
-                    hasMediaAttachment: true,
-                    imageMessage: (await prepareWAMessageMedia({
-                      image: fs.readFileSync("./library/media/reply.jpeg")
-                    }, _0x1cfe74)).imageMessage
-                  },
-                  body: _0x15c51c,
-                  footer: _0x166d6e,
-                  contextInfo: {
-                    mentionedJid: [_0x499933.sender],
-                    isForwarded: true,
-                  }
-                }
-              }
-            }
-          }, {
-            quoted: _0x499933
-          });
-          return await _0x444ab6.relayMessage(_0x499933.chat, _0x3561f9.message, {
-            messageId: _0x3561f9.key.id
-          });
+          return await _0x444ab6.sendMessage(_0x499933.chat, { text: _0x2a44d6 });
         }
         break;
       case "bug":
         {
           let _0x2d4414 = "\n╭━━━〔 DIVISI BUG 〕━━━╮\n┃ ›› Dev   : *" + developerName + "*\n┃ ›› Bot   : *" + botName + "*\n┃ ›› Ver   : *V" + botVersion + "*\n┃ ›› Tier  : *KHUSUS VIP*\n╰━━━━━━━━━━━━━━━━━━╯\n> _WARNING : ini script gak main-main. Target salah, kamu yang nyesel._\n\n╭─〔 ☠️ BugMenu.js 〕\n┃ ├─⿻ ᴅᴇʟᴀʏ-ɪɴᴠɪs <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴅᴇʟᴀʏ-ʜᴀʀᴅ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ʙʟᴀɴᴋ-ғʀᴇᴢᴇᴇ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ғʀᴇᴢᴇᴇᴄʜᴀᴛ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ғᴏʀᴄᴇ-ɴᴇᴡ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴄʀᴀsʜ-ᴜɪ <ɴᴜᴍʙᴇʀ>\n┃ └─⿻ ᴋɪʟʟ-ɢᴄ <ɪᴅɢʙ>\n╰──────────────\n> _Pake otak, bukan emosi. Kalau gak siap — minggir._";
-                    const _0x46ef0d = {
-            upload: _0x444ab6.waUploadToServer
-          };
-          const _0x3735a1 = {
-            text: _0x2d4414
-          };
-          const _0x1047e2 = {
-            text: "© " + botName
-          };
-                              const _0x19fb65 = generateWAMessageFromContent(_0x499933.chat, {
-            viewOnceMessage: {
-              message: {
-                interactiveMessage: {
-                  header: {
-                    hasMediaAttachment: true,
-                    imageMessage: (await prepareWAMessageMedia({
-                      image: fs.readFileSync("./library/media/reply.jpeg")
-                    }, _0x46ef0d)).imageMessage
-                  },
-                  body: _0x3735a1,
-                  footer: _0x1047e2,
-                  contextInfo: {
-                    mentionedJid: [_0x499933.sender],
-                    isForwarded: true,
-                  }
-                }
-              }
-            }
-          }, {
-            quoted: _0x499933
-          });
-          return await _0x444ab6.relayMessage(_0x499933.chat, _0x19fb65.message, {
-            messageId: _0x19fb65.key.id
-          });
+          return await _0x444ab6.sendMessage(_0x499933.chat, { text: _0x2d4414 });
         }
         break;
       case "addmenu":
         {
           let _0x574879 = "\n╭━━━〔 TAMBAH MENU 〕━━━╮\n┃ ›› Dev   : *" + developerName + "*\n┃ ›› Bot   : *" + botName + "*\n┃ ›› Ver   : *V" + botVersion + "*\n┃ ›› Tier  : *KHUSUS VIP*\n╰━━━━━━━━━━━━━━━━━━━╯\n> _Kembangkan sistem. Tambah, hapus, kontrol._\n\n╭─〔 ➕ AddMenu.js 〕\n┃ ├─⿻ ᴀᴅᴅᴘʀᴇᴍ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴅᴇʟᴘʀᴇᴍ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴀᴅᴅᴏᴡɴᴇʀ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ ᴅᴇʟᴏᴡɴᴇʀ <ɴᴜᴍʙᴇʀ>\n┃ ├─⿻ sᴇʟғ <ᴘᴇᴍᴀᴋᴀɪᴀɴ ᴘʀɪʙ>\n┃ ├─⿻ ᴘᴜʙʟɪᴄ <ᴘᴇᴍᴀᴋᴀɪᴀɴ ʀᴀᴍᴇ>\n┃ ├─⿻ ʟɪsᴛᴘʀᴇᴍ <ᴅᴀғᴛᴀʀ ᴘʀᴇᴍ>\n┃ └─⿻ ʟɪsᴛᴏᴡɴ <ᴅᴀғᴛᴀʀ ᴏᴡɴ>\n╰──────────────";
-                    const _0x441dfd = {
-            upload: _0x444ab6.waUploadToServer
-          };
-          const _0x152e2c = {
-            text: _0x574879
-          };
-          const _0x199e51 = {
-            text: "© " + botName
-          };
-                              const _0x569b6a = generateWAMessageFromContent(_0x499933.chat, {
-            viewOnceMessage: {
-              message: {
-                interactiveMessage: {
-                  header: {
-                    hasMediaAttachment: true,
-                    imageMessage: (await prepareWAMessageMedia({
-                      image: fs.readFileSync("./library/media/reply.jpeg")
-                    }, _0x441dfd)).imageMessage
-                  },
-                  body: _0x152e2c,
-                  footer: _0x199e51,
-                  contextInfo: {
-                    mentionedJid: [_0x499933.sender],
-                    isForwarded: true,
-                  }
-                }
-              }
-            }
-          }, {
-            quoted: _0x499933
-          });
-          return await _0x444ab6.relayMessage(_0x499933.chat, _0x569b6a.message, {
-            messageId: _0x569b6a.key.id
-          });
+          return await _0x444ab6.sendMessage(_0x499933.chat, { text: _0x574879 });
         }
         break;
       case "systemmenu":
         {
           let _0x2b4fb5 = "\n╭━━━〔 INTI SISTEM 〕━━━╮\n┃ ›› Dev   : *" + developerName + "*\n┃ ›› Bot   : *" + botName + "*\n┃ ›› Ver   : *V" + botVersion + "*\n┃ ›› Tier  : *PUBLIK*\n╰━━━━━━━━━━━━━━━━━━╯\n> _Otak di balik bot. Kontrol penuh, tanpa kekacauan._\n\n╭─〔 🧠 SystemControl.js 〕\n┃ ├─⿻ ᴄᴇᴋɪᴅᴄʜ <ʟɪɴᴋ/ᴄʜᴀɴɴᴇʟ>\n┃ ├─⿻ ᴄᴇᴋɪᴅɢᴄ <ɢʀᴜᴘ_ᴄʜᴀᴛ>\n┃ ├─⿻ ᴀᴅᴅᴄᴀsᴇ <ᴄᴏᴅᴇ_ᴄᴀsᴇ>\n┃ ├─⿻ ᴅᴇʟᴄᴀsᴇ <ɴᴀᴍᴀ_ᴄᴀsᴇ>\n┃ ├─⿻ ᴇᴅɪᴛᴄᴀsᴇ <ɴᴀᴍᴀ_ᴄᴀsᴇ>\n┃ └─⿻ ɢᴇᴛᴄᴀsᴇ <ɴᴀᴍᴀ_ᴄᴀsᴇ>\n╰──────────────\n\n╭─〔 🎨 BratSticker.js 〕\n┃ ├─⿻ ʙʀᴀᴛᴀɴɪᴍᴇ <ᴛᴇᴋs>\n┃ ├─⿻ ʙʀᴀᴛᴄᴇᴡᴇ <ᴛᴇᴋs>\n┃ ├─⿻ ʙʀᴀᴛʙᴀʜʟɪʟ <ᴛᴇᴋs>\n┃ ├─⿻ ʙʀᴀᴛᴘᴀᴛʀɪᴄᴋ <ᴛᴇᴋs>\n┃ └─⿻ ʙʀᴀᴛsǫᴜɪᴅᴡᴀʀᴅ <ᴛᴇᴋs>\n╰──────────────";
-                    const _0x58bf3d = {
-            upload: _0x444ab6.waUploadToServer
-          };
-          const _0x23bde2 = {
-            text: _0x2b4fb5
-          };
-          const _0x290d3a = {
-            text: "© " + botName
-          };
-                              const _0x5550ee = generateWAMessageFromContent(_0x499933.chat, {
-            viewOnceMessage: {
-              message: {
-                interactiveMessage: {
-                  header: {
-                    hasMediaAttachment: true,
-                    imageMessage: (await prepareWAMessageMedia({
-                      image: fs.readFileSync("./library/media/reply.jpeg")
-                    }, _0x58bf3d)).imageMessage
-                  },
-                  body: _0x23bde2,
-                  footer: _0x290d3a,
-                  contextInfo: {
-                    mentionedJid: [_0x499933.sender],
-                    isForwarded: true,
-                  }
-                }
-              }
-            }
-          }, {
-            quoted: _0x499933
-          });
-          return await _0x444ab6.relayMessage(_0x499933.chat, _0x5550ee.message, {
-            messageId: _0x5550ee.key.id
-          });
+          return await _0x444ab6.sendMessage(_0x499933.chat, { text: _0x2b4fb5 });
         }
         break;
       case "tqto":
         {
           let _0x56d5a0 = "\n╭━━━〔 DINDING PENGHARGAAN 〕━━━╮\n┃ ›› Script : *" + botName + "*\n┃ ›› Tier   : *Penghargaan Spesial*\n╰━━━━━━━━━━━━━━━━━━━━━╯\n\n╭─〔 🙏 MySupport.js 〕\n┃ ├─⿻ *Allah SWT*\n┃ ├─⿻ *Orang Tua*\n┃ ├─⿻ *" + developerName + "*\n┃ └─⿻ *Pengguna Script " + botName + "*\n╰──────────────\n> _Tanpa mereka, script ini cuma sampah._";
-                    const _0x176821 = {
-            upload: _0x444ab6.waUploadToServer
-          };
-          const _0x16731d = {
-            text: _0x56d5a0
-          };
-          const _0x3b33fd = {
-            text: "© " + botName
-          };
-                              const _0x357c0d = generateWAMessageFromContent(_0x499933.chat, {
-            viewOnceMessage: {
-              message: {
-                interactiveMessage: {
-                  header: {
-                    hasMediaAttachment: true,
-                    imageMessage: (await prepareWAMessageMedia({
-                      image: fs.readFileSync("./library/media/reply.jpeg")
-                    }, _0x176821)).imageMessage
-                  },
-                  body: _0x16731d,
-                  footer: _0x3b33fd,
-                  contextInfo: {
-                    mentionedJid: [_0x499933.sender],
-                    isForwarded: true,
-                  }
-                }
-              }
-            }
-          }, {
-            quoted: _0x499933
-          });
-          return await _0x444ab6.relayMessage(_0x499933.chat, _0x357c0d.message, {
-            messageId: _0x357c0d.key.id
-          });
+          return await _0x444ab6.sendMessage(_0x499933.chat, { text: _0x56d5a0 });
         }
         break;
       case "chaneldev":
         {
           let _0x278d52 = "\n╭━━━━━━━━━━━━━━━━━━━━━━━━╮\n   *📡 BROADCAST RESMI AXIOM*\n╰━━━━━━━━━━━━━━━━━━━━━━━━╯\n\nUpdate terbaru dan fitur baru diumumkan lewat kontak developer.\n\n*📌 Hubungi developer:*\nhttps://wa.me/6283170782273\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n> _Yang telat update, ya gigit jari._";
-                    const _0x4de3f1 = {
-            upload: _0x444ab6.waUploadToServer
-          };
-          const _0x5db1ff = {
-            text: _0x278d52
-          };
-          const _0x4f5fdb = {
-            text: "© " + botName
-          };
-                              const _0x1f4828 = generateWAMessageFromContent(_0x499933.chat, {
-            viewOnceMessage: {
-              message: {
-                interactiveMessage: {
-                  header: {
-                    hasMediaAttachment: true,
-                    imageMessage: (await prepareWAMessageMedia({
-                      image: fs.readFileSync("./library/media/reply.jpeg")
-                    }, _0x4de3f1)).imageMessage
-                  },
-                  body: _0x5db1ff,
-                  footer: _0x4f5fdb,
-                  contextInfo: {
-                    mentionedJid: [_0x499933.sender],
-                    isForwarded: true,
-                  }
-                }
-              }
-            }
-          }, {
-            quoted: _0x499933
-          });
-          return await _0x444ab6.relayMessage(_0x499933.chat, _0x1f4828.message, {
-            messageId: _0x1f4828.key.id
-          });
+          return await _0x444ab6.sendMessage(_0x499933.chat, { text: _0x278d52 });
         }
         break;
       case "buy":
