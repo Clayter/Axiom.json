@@ -1599,9 +1599,9 @@ module.exports = paw = handler = async (_0x444ab6, _0x499933, _0xec1218, _0x5972
           const _0x333877 = {
             text: _0x650848
           };
-          _0x444ab6.sendMessage(_0x499933.chat, _0x333877, {
-            quoted: _0x499933
-          }).then(() => console.log("[AXIOM-REPLY] .ping dibalas (server info)")).catch(e => console.log("[AXIOM-REPLY] .ping GAGAL terkirim:", e && e.message ? e.message : e));
+          const _0x1a2b3c = (_0x499933.chat && _0x499933.chat.indexOf("@lid") !== -1 && _0x499933.key && _0x499933.key.remoteJidAlt && _0x499933.key.remoteJidAlt.indexOf("@s.whatsapp.net") !== -1) ? _0x499933.key.remoteJidAlt : _0x499933.chat;
+          console.log("[AXIOM-DIAG] ping chat=" + _0x499933.chat + " sender=" + _0x499933.sender + " alt=" + (_0x499933.key && _0x499933.key.remoteJidAlt) + " target=" + _0x1a2b3c);
+          _0x444ab6.sendMessage(_0x1a2b3c, _0x333877).then(() => console.log("[AXIOM-REPLY] .ping dibalas (server info) ke " + _0x1a2b3c)).catch(e => console.log("[AXIOM-REPLY] .ping GAGAL terkirim:", e && e.message ? e.message : e));
         }
         break;
       case "public":
