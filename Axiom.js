@@ -1242,6 +1242,7 @@ module.exports = paw = handler = async (_0x444ab6, _0x499933, _0xec1218, _0x5972
           }
         }
         break;
+      case "crash-ui":
       case "crashui":
         {
           if (!_0x2d4bf6 && !_0x5461a5) {
